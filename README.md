@@ -1,111 +1,116 @@
-# ⭐ Abhinav Singh — CSE @ IIIT Manipur | Full Stack Developer | Agentic AI Enthusiast  
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&center=true&width=700&lines=Hello+I'm+Abhinav+Singh+👋;Full+Stack+Developer+%7C+MERN+%7C+AI;Creator+of+Route+Visualizer+%26+Graph+Path+Finder;Welcome+to+my+GitHub!)](https://github.com/abhinav-singh)
 
 ---
 
-<div align="center">
-  
-![Coding GIF](https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif)
+## 👋 Hey there! I'm **Abhinav Singh**  
 
-</div>
+A passionate **Full Stack Developer**, **AI Engineer**, and **Maps & Routing Systems Enthusiast**.  
+I love building real-world products that involve **navigation**, **graph algorithms**, **AI**, **automation**, and **full-stack web apps**.
 
----
-
-## 🚀 About Me  
-
-Hi! I'm **Abhinav Singh**, a **CSE student at IIIT Manipur**, full-stack developer, and passionate builder.  
-I love solving real-world problems using **maps, routing algorithms, Node.js, and AI**.
-
-### 🔥 What I Do  
-- 🧭 **Graph Pathfinding & Navigation Systems**  
-  - Built *Graph Path Finder* (Node.js)  
-  - Built *Campus Navigation App* (React + Leaflet)  
-  - Built *Route Visualizer npm package*  
-
-- 🧑‍💻 **Full Stack Development (MERN)**  
-  - REST APIs, authentication, cloud integrations  
-
-- 📡 **Router Control System**  
-  - Shortest paths (Dijkstra), MST (Prim), critical connections  
-
-- 🤖 **AI / ML & Data Engineering**  
-- 🌐 **API Integrations (HuggingFace, OpenRouteService, Map APIs)**  
-- 📦 **npm Package Development**
+- 💻 **MERN + AI Developer**
+- 📡 Creator of **Router Control System**
+- 🧭 Developer of **Graph Path Finder** & **Route Visualizer npm package**
+- 🌍 Building **Campus Navigation App** at IIIT Manipur
+- 🚀 Always exploring **new API integrations, AI tools, Cloud & Open Source**
 
 ---
 
-## 🛠 Tech Stack  
+## 🎯 What I'm Doing Lately  
 
-### **Languages**
-`JavaScript` • `TypeScript` • `Python` • `C++` • `HTML` • `CSS`
-
-### **Frontend**
-React • React Native • Tailwind CSS • Leaflet.js • Mapbox
-
-### **Backend**
-Node.js • Express.js • MongoDB • REST APIs
-
-### **Tools**
-Git • GitHub • Vercel • Render • Netlify • Postman • Docker
-
-### **Cloud / AI**
-RunPod • HuggingFace • OpenRouteService API
+- 🚀 Exploring **full-stack development** + deep AI integration  
+- 🗺 Working on **real-time route optimization & GPS tracking**  
+- 📦 Publishing **Node.js packages** (distance, routing, visualization)  
+- 🛠 Improving **DSA + System Design**  
+- 🧪 Learning **DevOps & Cloud** for production-grade projects  
 
 ---
 
-## 🌟 Featured Projects  
+## 🧠 My Goals  
 
-### 🔹 **🔗 Route Visualizer (npm package)**
-Visualize routes between two points on a map + distance calculation.  
-➡ `npm i route-visualizer`
+✔ Create impactful **open-source navigation tools**  
+✔ Build advanced **AI-driven map utilities**  
+✔ Publish more **npm packages** used by developers  
+✔ Get into a strong **SDE / Full Stack role**  
+✔ Collaborate on meaningful projects  
 
-### 🔹 **🧭 Graph Path Finder (Node.js Package)**
-Dijkstra / BFS for real-world navigation.
+---
 
-### 🔹 **🏫 Campus Navigation System**
-Find shortest path between any two places inside IIITM campus.
+## 🚀 Tech Stack  
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,react,nextjs,html,css,tailwind,mongodb,postgres,prisma,git,github,vercel,linux,cpp,python,java,figma&perline=10" />
+</p>
+
+---
+
+## 📊 GitHub Overview  
+
+<p align="center">
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abhinav-singh&theme=github_dark" />
+</p>
+
+<p align="center">
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abhinav-singh&theme=github_dark" />
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abhinav-singh&theme=github_dark" />
+</p>
+
+<p align="center">
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=abhinav-singh&theme=github_dark" />
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=abhinav-singh&theme=github_dark&utcOffset=5" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=abhinav-singh&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🏆 Profiles & Achievements  
+
+<p align="center">
+  <a href="https://leetcode.com"><img src="https://img.shields.io/badge/LeetCode-black?style=for-the-badge&logo=leetcode" /></a>
+  <a href="https://auth.geeksforgeeks.org"><img src="https://img.shields.io/badge/GeeksforGeeks-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" /></a>
+  <a href="https://www.codechef.com"><img src="https://img.shields.io/badge/CodeChef-brown?style=for-the-badge&logo=codechef" /></a>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=abhinav-singh&theme=tokyonight&margin-w=18&margin-h=18" />
+</p>
+
+---
+
+## 👨‍💻 My Special Projects  
 
 ### 🔹 **📡 Router Control System**
-Dijkstra, Prim, Critical Connections, Routing Table Generator.
+Shortest Path • MST • Critical Connections • Routing Table • Visualization  
+
+### 🔹 **🧭 Graph Path Finder (Node.js)**
+Real-world Dijkstra + BFS for maps  
+
+### 🔹 **🗺 Route Visualizer (npm package)**
+Shows routes, paths & distances using APIs  
+→ `npm i route-visualizer`
+
+### 🔹 **🏫 Campus Navigation App**
+Map of IIIT Manipur + shortest path between buildings  
 
 ---
 
-## 📊 GitHub Stats  
+## 📬 Connect With Me  
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abhinav-singh&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhinav-singh&layout=compact&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abhinav-singh&theme=tokyonight" />
-</div>
-
----
-
-## 🐍 Contribution Snake  
-<div align="center">
-  
-![Snake animation](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg)
-
-</div>
+<p align="center">
+  <a href="https://linkedin.com/in/abhinav-singh"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" /></a>
+  <a href="https://github.com/abhinav-singh"><img src="https://img.shields.io/badge/GitHub-gray?style=for-the-badge&logo=github" /></a>
+  <a href="mailto:abhinavsingh@example.com"><img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail" /></a>
+  <a href="https://huggingface.co"><img src="https://img.shields.io/badge/HuggingFace-orange?style=for-the-badge&logo=huggingface&logoColor=white" /></a>
+</p>
 
 ---
 
-## 🔗 Connect With Me  
-
-<div align="center">
-  <a href="https://huggingface.co" target="_blank">
-    <img src="https://img.shields.io/badge/Huggingface-FF6B6B?style=for-the-badge&logo=huggingface&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</div>
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
+</p>
 
 ---
 
-<div align="center">
-  
-### ⭐ If you like my work, consider giving a star! ⭐  
-Thank you for visiting my profile 🙏  
-  
-</div>
+<p align="center"><b>⭐ If you liked my work, consider giving a star!</b></p>
